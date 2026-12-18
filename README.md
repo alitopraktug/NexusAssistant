@@ -1,85 +1,34 @@
-An all-in-one desktop productivity assistant built with C++ and the ICB GUI Framework.
+# NexusAssistant
 
-# 🚀 NexusAssistant
+A Windows desktop assistant in C++ that brings tasks, reminders, finance, weather and sports into one window.
 
-NexusAssistant is a desktop productivity assistant developed in **C++** using **Visual Studio** and the **ICB GUI Framework**.
+## Features
 
-The project combines multiple daily productivity tools into a single desktop application, providing users with an organized and user-friendly interface for managing everyday activities.
+- Tasks, schedule, reminders and special days
+- Income and expense log, portfolio tracking
+- Vehicle service and workout tracking
+- Weather from Open-Meteo and football scores from ESPN, fetched with WinHTTP and cached locally
+- Command box that turns short sentences into tasks
 
----
+## Built with
 
-## ✨ Features
+C++, Win32 API, GDI+, WinHTTP and the ICBYTES (ICB) GUI library, in Visual Studio.
 
-- 📅 Schedule & Task Management
-- 🔔 Notifications & Reminders
-- 🎉 Special Days Tracker
-- 🌤️ Weather Information
-- ⚽ Sports Updates
-- 🚗 Vehicle Service Tracking
-- 💰 Personal Finance Tracking
-- 📈 Portfolio Monitoring
-- 💪 Workout Progress Tracking
-- 🤖 AI Assistant Module
-- ⚙️ User Settings
+## Structure
 
----
+| File | Responsibility |
+|---|---|
+| `main.cpp`, `app.h` | Start-up and shared state |
+| `pages.cpp`, `forms.cpp`, `ui.cpp`, `graphics.cpp` | Screens, input forms and drawing |
+| `data.cpp` | Saving and loading local data |
+| `weather.cpp`, `sports.cpp` | Online data and caching |
 
-## 🛠️ Technologies
+## Run
 
-- C++
-- Visual Studio
-- Win32 API
-- GDI+
-- WinHTTP
-- ICB GUI Framework (Custom GUI Library)
+Open `NexusAssistant/NexusAssistant/NexusAssistant.sln` in Visual Studio and build for x64. The ICBYTES library is not included and must be installed separately.
 
----
+The app keeps its data in plain text files next to the program. They are created on first use and are ignored by Git.
 
-## 🖥️ About the GUI Framework
+## Authors
 
-This project was built using the **ICB GUI Framework**, a custom C++ graphical user interface library developed for educational purposes.
-
-The framework provides reusable UI components, image rendering, event handling, and window management on top of the Win32 API, allowing developers to build desktop applications more efficiently while focusing on application logic.
-
----
-
-## 📂 Project Structure
-
-```text
-NexusAssistant
-│
-├── Source Files
-├── Header Files
-├── Resources
-├── Images
-├── Libraries
-└── Visual Studio Solution
-```
-
----
-
-## 🎯 Project Purpose
-
-The purpose of this project is to demonstrate desktop software development using modern C++ concepts together with a custom GUI framework.
-
-It integrates multiple independent utility modules into a single desktop application while emphasizing clean interface design and modular software architecture.
-
----
-
-## 📸 Screenshots
-
-> Screenshots will be added soon.
-
----
-
-## 👨‍💻 Developer
-
-**Ali Toprak Tuğtekin**
-
-Computer Engineer
-
-GitHub: https://github.com/alitopraktug
-
-LinkedIn: https://linkedin.com/in/ali-toprak-tuğtekin-b97b11341
-
----
+Developed by Ali Toprak Tuğtekin and Efe Bora as a university project.

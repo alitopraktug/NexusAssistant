@@ -1,0 +1,4 @@
+# personal data written by the app at run time
+NexusAssistant/NexusAssistant/NexusAssistant/*.txt
+*.vcxproj.user
+.vs/
