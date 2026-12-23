@@ -31,4 +31,4 @@ The app keeps its data in plain text files next to the program. They are created
 
 ## Authors
 
-Developed by [alitopraktug](https://github.com/alitopraktug) and Efe Bora.
+Developed by Ali Toprak Tuğtekin and Efe Bora as a university project.
